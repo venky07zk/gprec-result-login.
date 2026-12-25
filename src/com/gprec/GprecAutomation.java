@@ -27,7 +27,7 @@ public class GprecAutomation {
             driver.get("https://examcell.gprec.ac.in/ResultLogin.aspx");
 
             String initialUrl = driver.getCurrentUrl();
-            int year = 2005 ;
+            int year = 2006 ;
 
             for (int month = 12; month >= 1; month--) {
                 YearMonth ym = YearMonth.of(year, month);
@@ -37,7 +37,7 @@ public class GprecAutomation {
 
                     WebElement rollNo = wait.until(ExpectedConditions.elementToBeClickable(ROLL_NO_LOCATOR));
                     rollNo.clear();
-                    rollNo.sendKeys("259XA05523");
+                    rollNo.sendKeys("259XA0XXXX");
 
                     WebElement password = wait.until(ExpectedConditions.elementToBeClickable(PASSWORD_LOCATOR));
                     password.clear();
